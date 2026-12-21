@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="tg">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#7a1f2e" />
+    <meta name="description" content="{% block description %}Мебели Туркия: анҷомҳои хоб, катҳо, ҷевонҳо ва мизҳои ороишӣ. Дар WhatsApp, Telegram ё Instagram нависед — фурӯшанда зуд ҷавоб медиҳад. Расонидан дар тамоми Тоҷикистон.{% endblock %}" />
+    <title{% block title_attr %} data-i18n="{% block title_key %}title_home{% endblock %}"{% endblock %}>{% block title %}Muslihiddin Mebel — мебел барои хобгоҳ{% endblock %}</title>
+    <link rel="canonical" href="{{ site_origin }}{{ request.path }}" />
+    <meta property="og:site_name" content="Muslihiddin Mebel" />
+    <meta property="og:type" content="{% block og_type %}website{% endblock %}" />
+    <meta property="og:locale" content="tg_TJ" />
+    <meta property="og:url" content="{{ site_origin }}{{ request.path }}" />
+    <meta property="og:title" content="{% block og_title %}Muslihiddin Mebel — мебели Туркия дар Тоҷикистон{% endblock %}" />
+    <meta property="og:description" content="{% block og_description %}Анҷомҳои хоб, катҳо, ҷевонҳо ва мизҳои ороишӣ. Расонидан дар тамоми Тоҷикистон.{% endblock %}" />
+    <meta property="og:image" content="{% block og_image %}{{ site_origin }}/brand-hero-1200.jpg{% endblock %}" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Cinzel:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/admin-icon.png" />
+    <link rel="stylesheet" href="/styles.css" />
+    <script>
+      // Runs before the first paint: picks the page-transition fallback and the
+      // intro curtain (once per browser session) without any flash.
+      (function () {
+        var root = document.documentElement;
+        if (!("onpagereveal" in window)) root.classList.add("no-vt");
+        try {
+          if (sessionStorage.getItem("mm-intro") || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+          sessionStorage.setItem("mm-intro", "1");
+        } catch (error) {
+          return;
+        }
+        root.classList.add("intro", "intro-hold");
+        setTimeout(function () { root.classList.remove("intro-hold"); }, 1500);
+        setTimeout(function () { root.classList.remove("intro"); }, 2450);
+      })();
+    </script>
+    <script src="/app.js" defer></script>
+  </head>
+  <body data-page="{{ page }}" data-phone="{{ shop.phone }}" data-phone-href="{{ shop_phone_href }}" data-phone2="{{ shop.phone2 }}" data-phone2-href="{{ shop_phone2_href }}" data-city="{{ shop.city }}" data-whatsapp="{{ shop.whatsapp }}" data-telegram-url="{{ shop_telegram_url }}" data-instagram-url="{{ shop_instagram_url }}">
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+      <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+      <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+      <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6-6.2-6-11a6 6 0 0 1 12 0c0 4.8-6 11-6 11z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="10" r="2" fill="currentColor"/></symbol>
+      <symbol id="i-truck" viewBox="0 0 24 24"><path d="M3 6h11v9H3zM14 9h4l3 3v3h-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="7" cy="17" r="2" fill="#fff" stroke="currentColor" stroke-width="2"/><circle cx="17" cy="17" r="2" fill="#fff" stroke="currentColor" stroke-width="2"/></symbol>
+      <symbol id="i-cart" viewBox="0 0 24 24"><path d="M3 4h2l2.5 11h10L20 8H6.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="9" cy="19" r="1.5" fill="currentColor"/><circle cx="17" cy="19" r="1.5" fill="currentColor"/></symbol>
+      <symbol id="i-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.31l-.34-.2-3.57.93.95-3.48-.22-.36a9.43 9.43 0 0 1-1.44-5.02c0-5.2 4.24-9.44 9.45-9.44 2.52 0 4.89.99 6.67 2.77a9.37 9.37 0 0 1 2.76 6.68c0 5.2-4.24 9.44-9.45 9.44M20.09 3.9A11.3 11.3 0 0 0 12.05.57C5.79.57.69 5.66.69 11.93c0 2 .52 3.96 1.52 5.68L.6 23.5l6.03-1.58a11.3 11.3 0 0 0 5.42 1.38h.01c6.26 0 11.36-5.1 11.36-11.36 0-3.03-1.18-5.89-3.33-8.03"/></symbol>
+      <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.3" fill="currentColor"/></symbol>
+      <symbol id="i-telegram" viewBox="0 0 24 24"><path fill="currentColor" d="M21.94 4.3 18.9 19.27c-.23 1.02-.83 1.27-1.69.79l-4.66-3.43-2.25 2.16c-.25.25-.46.46-.94.46l.34-4.74 8.62-7.79c.37-.33-.08-.52-.58-.18L7.1 13.25 2.5 11.81c-1-.31-1.02-1 .21-1.48L20.65 3.4c.83-.31 1.56.19 1.29.9"/></symbol>
+      <symbol id="i-grid" viewBox="0 0 24 24"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+      <symbol id="i-sofa" viewBox="0 0 48 48"><path d="M10 22v-6a4 4 0 0 1 4-4h20a4 4 0 0 1 4 4v6" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M6 22a3 3 0 0 1 6 0v4h24v-4a3 3 0 0 1 6 0v10H6z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="M10 32v4M38 32v4" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></symbol>
+      <symbol id="i-bed" viewBox="0 0 48 48"><path d="M6 12v24M6 28h36v8M42 28v-4a6 6 0 0 0-6-6H20v10" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="13" cy="22" r="3.5" fill="none" stroke="currentColor" stroke-width="2.5"/></symbol>
+      <symbol id="i-table" viewBox="0 0 48 48"><path d="M6 18h36M12 18v18M36 18v18M16 26h16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><path d="M20 12h8" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></symbol>
+      <symbol id="i-lamp" viewBox="0 0 48 48"><path d="M17 8h14l5 14H12zM24 22v16M16 38h16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+      <symbol id="i-bed2" viewBox="0 0 48 48"><path d="M8 14h32v12H8zM6 26h36v9H6zM9 35v4M39 35v4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M14 20h8M26 20h8" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></symbol>
+      <symbol id="i-wardrobe" viewBox="0 0 48 48"><path d="M10 5h28v34H10zM24 5v34M12 39v4M36 39v4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M20 18v8M28 18v8" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></symbol>
+      <symbol id="i-dresser" viewBox="0 0 48 48"><ellipse cx="24" cy="12" rx="8" ry="8" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M8 22h32v16H8zM8 30h32M10 38v4M38 38v4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M21 26h6M21 34h6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></symbol>
+      <symbol id="i-mirror" viewBox="0 0 48 48"><rect x="16" y="4" width="16" height="32" rx="8" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M24 36v5M15 43h18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><path d="M21 12l5-4M21 18l7-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity=".6"/></symbol>
+      <symbol id="i-tree" viewBox="0 0 48 48"><g fill="currentColor"><circle cx="24" cy="15" r="9"/><circle cx="15" cy="18" r="7"/><circle cx="33" cy="18" r="7"/><circle cx="18.5" cy="10.5" r="6"/><circle cx="29.5" cy="10.5" r="6"/><circle cx="24" cy="8" r="6"/><circle cx="10.5" cy="23" r="4.5"/><circle cx="37.5" cy="23" r="4.5"/><circle cx="24" cy="22" r="7"/><path d="M22.4 39.5c.5-5.6-.2-10.6-3.4-15.5h2.4c1.4 2.2 2.2 4.4 2.6 6.6.4-2.2 1.2-4.4 2.6-6.6H29c-3.2 4.9-3.9 9.9-3.4 15.5z"/></g><g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M22.6 37.5c-2 1.8-5 2.6-9 2.9M25.4 37.5c2 1.8 5 2.6 9 2.9M23 39c-1 1.4-2.6 2.3-4.6 2.8M25 39c1 1.4 2.6 2.3 4.6 2.8M11 42.5h26"/></g><g fill="#00000033"><circle cx="17" cy="14" r="1.2"/><circle cx="27" cy="12" r="1.2"/><circle cx="31" cy="19" r="1.2"/><circle cx="20" cy="20" r="1.2"/><circle cx="13" cy="21" r="1"/><circle cx="35" cy="23" r="1"/><circle cx="24" cy="16" r="1"/></g></symbol>
+    </svg>
+
+    <div class="intro-overlay" aria-hidden="true">
+      <div class="intro-panel intro-top"></div>
+      <div class="intro-panel intro-bottom"></div>
+      <div class="intro-mark">
+        <svg class="intro-tree"><use href="#i-tree"/></svg>
+        <div class="intro-name"><i style="--i:0">M</i><i style="--i:1">U</i><i style="--i:2">S</i><i style="--i:3">L</i><i style="--i:4">I</i><i style="--i:5">H</i><i style="--i:6">I</i><i style="--i:7">D</i><i style="--i:8">D</i><i style="--i:9">I</i><i style="--i:10">N</i></div>
+        <div class="intro-line"></div>
+        <div class="intro-sub">MEBEL</div>
+      </div>
+    </div>
+
+    <div class="topbar">
+      <div class="shell topbar-inner">
+        <span class="topbar-item"><svg><use href="#i-pin"/></svg>{{ shop.city }}</span>
+        <span class="topbar-item hide-sm"><svg><use href="#i-truck"/></svg><span data-i18n="delivery_country">Расонидан дар тамоми кишвар</span></span>
+        <a class="topbar-item topbar-phone" href="tel:{{ shop_phone_href }}"><svg><use href="#i-phone"/></svg>{{ shop.phone }}</a>{% if shop.phone2 %}
+        <a class="topbar-item topbar-phone2 hide-sm" href="tel:{{ shop_phone2_href }}">{{ shop.phone2 }}</a>{% endif %}
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="logo" href="/" aria-label="Muslihiddin Mebel — саҳифаи асосӣ" data-i18n-aria="home_aria">
+          <span class="logo-badge" aria-hidden="true"><svg><use href="#i-tree"/></svg></span>
+          <span class="logo-text">muslihiddin<b>mebel</b></span>
+        </a>
+        <form class="header-search" action="/catalog" method="get" role="search">
+          <svg class="search-icon" aria-hidden="true"><use href="#i-search"/></svg>
+          <input type="search" name="q" placeholder="Диван, хобгоҳ, миз…" data-i18n-placeholder="search_placeholder" aria-label="Ҷустуҷӯ дар эълонҳо" data-i18n-aria="search_aria" value="{{ request.GET.q|default:'' }}" maxlength="80" />
+          <button class="btn btn-primary" type="submit" data-i18n="find">Ҷустуҷӯ</button>
+        </form>
+        <nav class="header-actions" aria-label="Амалҳои зуд" data-i18n-aria="quick_actions">
+          <a class="header-action" href="/catalog" {% if page == "catalog" %}aria-current="page"{% endif %}><svg aria-hidden="true"><use href="#i-grid"/></svg><span data-i18n="catalog">Каталог</span></a>
+          <a class="header-action" href="https://wa.me/{{ shop.whatsapp }}" target="_blank" rel="noreferrer"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg><span>WhatsApp</span></a>
+          <button class="language-toggle" id="language-toggle" type="button" aria-label="Таҳвили забон" data-i18n-aria="language_switch">Русский</button>
+        </nav>
+      </div>
+      <nav class="subnav shell" aria-label="Бахшҳо" data-i18n-aria="sections">
+        <a href="/catalog?category=bedroom" data-i18n="bedrooms">Анҷомҳои хоб</a>
+        <a href="/catalog?category=beds" data-i18n="beds">Катҳо</a>
+        <a href="/catalog?category=wardrobes" data-i18n="wardrobes">Ҷевонҳо</a>
+        <a href="/catalog?category=dressers" data-i18n="dressers">Мизҳои ороишӣ</a>
+        <a href="/catalog?category=details" data-i18n="details">Ҷевончаҳо ва оинаҳо</a>
+        <span class="subnav-sep" aria-hidden="true"></span>
+        <a href="/about" {% if page == "about" %}aria-current="page"{% endif %} data-i18n="about">Дар бораи мағоза</a>
+        <a href="/delivery" {% if page == "delivery" %}aria-current="page"{% endif %} data-i18n="delivery">Расонидан</a>
+        <a href="/contacts" {% if page == "contacts" %}aria-current="page"{% endif %} data-i18n="contacts">Тамос</a>
+      </nav>
+    </header>
+
+    <main>
+      {% block content %}{% endblock %}
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell footer-grid">
+        <div>
+          <a class="logo logo-light" href="/" aria-label="Muslihiddin Mebel — саҳифаи асосӣ" data-i18n-aria="home_aria">
+            <span class="logo-badge" aria-hidden="true"><svg><use href="#i-tree"/></svg></span>
+            <span class="logo-text">muslihiddin<b>mebel</b></span>
+          </a>
+          <p data-i18n="footer_about">Мебели Туркия бо расонидан дар тамоми Тоҷикистон. Дар ягон эълон «Дар WhatsApp навиштан»-ро пахш кунед — фурӯшанда ба шумо ҷавоб медиҳад.</p>
+        </div>
+        <div>
+          <h4 data-i18n="for_buyers">Барои харидорон</h4>
+          <a href="/catalog" data-i18n="all_ads">Ҳама эълонҳо</a>
+          <a href="/delivery" data-i18n="delivery">Расонидан</a>
+        </div>
+        <div>
+          <h4 data-i18n="shop">Мағоза</h4>
+          <a href="/about" data-i18n="about">Дар бораи мағоза</a>
+          <a href="/contacts" data-i18n="contacts">Тамос</a>
+        </div>
+        <div>
+          <h4 data-i18n="connection">Алоқа</h4>
+          <a href="tel:{{ shop_phone_href }}">{{ shop.phone }}</a>
+          {% if shop.phone2 %}<a href="tel:{{ shop_phone2_href }}">{{ shop.phone2 }}</a>{% endif %}
+          <a href="https://wa.me/{{ shop.whatsapp }}" target="_blank" rel="noreferrer">WhatsApp</a>
+          {% if shop_telegram_url %}<a href="{{ shop_telegram_url }}" target="_blank" rel="noreferrer">Telegram</a>{% endif %}
+          {% if shop_instagram_url %}<a href="{{ shop_instagram_url }}" target="_blank" rel="noreferrer">Instagram</a>{% endif %}
+          <a href="/admin" data-i18n="owner_login">Воридшавӣ барои соҳиби мағоза</a>
+        </div>
+      </div>
+      <div class="shell footer-bottom">© Muslihiddin Mebel · <span data-i18n="country">Тоҷикистон</span></div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  </body>
+</html>

@@ -1,0 +1,30 @@
+{% extends "storefront/base.html" %}
+{% block title_key %}title_about{% endblock %}
+{% block title %}Дар бораи мағоза — Muslihiddin Mebel{% endblock %}
+{% block description %}Muslihiddin Mebel ба шумо дар интихоби мебели Туркия барои хонаатон кӯмак мекунад. Бо равиши мо шинос шавед.{% endblock %}
+{% block content %}
+  <div class="shell page-head">
+    <nav class="breadcrumbs" aria-label="Гузариш" data-i18n-aria="breadcrumbs"><a href="/" data-i18n="home">Асосӣ</a><span>›</span><span data-i18n="about">Дар бораи мағоза</span></nav>
+    <h1 data-i18n="about">Дар бораи мағоза</h1>
+  </div>
+  <section class="shell info-split">
+    <div class="info-media"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85" alt="Интерьери равшан бо мебел аз маводи табиӣ" data-i18n-alt="about_img_alt" loading="lazy" /></div>
+    <div class="info-card">
+      <span class="pill" data-i18n="philosophy">Фалсафаи мо</span>
+      <h2 data-i18n="about_h2">Мебеле, ки ҷузви зиндагӣ мегардад</h2>
+      <p class="pre-line">{{ shop.about }}</p>
+      <p data-i18n="about_text">Дар сомона — эълонҳои навтарин. Мол писанд омад? «Харидан»-ро пахш кунед ва мо дархости шуморо фавран дар чат мебинем.</p>
+      <div class="info-actions">
+        <a class="btn btn-primary" href="/catalog" data-i18n="to_catalog">Гузаштан ба каталог</a>
+        <a class="btn btn-outline" href="https://www.instagram.com/{{ shop.instagram }}/" target="_blank" rel="noreferrer">Instagram</a>
+      </div>
+    </div>
+  </section>
+  <section class="shell block">
+    <div class="feature-row">
+      <article class="feature"><svg aria-hidden="true"><use href="#i-sofa"/></svg><div><b data-i18n="character">Хислат</b><p data-i18n="character_text">Чизҳои ҷолибе меёбем, ки ба интерьер кайфият мебахшанд.</p></div></article>
+      <article class="feature"><svg aria-hidden="true"><use href="#i-bed"/></svg><div><b data-i18n="comfort">Роҳат</b><p data-i18n="comfort_text">Барои зиндагии ҳаррӯза мебели мувофиқ интихоб карданро ёрӣ медиҳем.</p></div></article>
+      <article class="feature"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg><div><b data-i18n="care">Ғамхорӣ</b><p data-i18n="care_text">Дар WhatsApp дар тамос мемонем ва дар ҳар марҳилаи интихоб маслиҳат медиҳем.</p></div></article>
+    </div>
+  </section>
+{% endblock %}

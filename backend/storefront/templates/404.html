@@ -1,0 +1,14 @@
+{% extends "storefront/base.html" %}
+{% block title_key %}title_404{% endblock %}
+{% block title %}Саҳифа ёфт нашуд — Muslihiddin Mebel{% endblock %}
+{% block content %}
+  <section class="shell not-found">
+    <p class="not-found-code" aria-hidden="true">404</p>
+    <h1 data-i18n="nf_title">Саҳифа ёфт нашуд</h1>
+    <p data-i18n="nf_text">Шояд эълон аллакай фурӯхта шуда ё суроға хато навишта шудааст. Ба каталог нигаред ё ба мо нависед.</p>
+    <div class="not-found-actions">
+      <a class="btn btn-accent btn-lg" href="/catalog" data-i18n="view_collection">Дидани коллексия</a>
+      <a class="btn btn-whatsapp btn-lg" href="https://wa.me/{{ shop.whatsapp }}" target="_blank" rel="noreferrer"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg><span data-i18n="write_whatsapp">Дар WhatsApp навиштан</span></a>
+    </div>
+  </section>
+{% endblock %}

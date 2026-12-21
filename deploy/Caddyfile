@@ -1,0 +1,16 @@
+# HTTPS in front of the site. Caddy gets and renews the certificate by itself.
+# SITE_DOMAIN comes from .env: your domain, or <ip-with-dashes>.sslip.io without one.
+{$SITE_DOMAIN} {
+	encode zstd gzip
+	reverse_proxy web:8000 {
+		# Chat long polling keeps a request open for up to ~20 seconds.
+		transport http {
+			read_timeout 60s
+		}
+	}
+}
+
+# Also answer on www. when a real domain is used (ignored for sslip.io addresses).
+www.{$SITE_DOMAIN} {
+	redir https://{$SITE_DOMAIN}{uri} permanent
+}

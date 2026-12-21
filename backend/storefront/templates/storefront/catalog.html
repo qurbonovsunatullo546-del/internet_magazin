@@ -1,0 +1,54 @@
+{% extends "storefront/base.html" %}
+{% block title_key %}title_catalog{% endblock %}
+{% block title %}Каталоги мебел — Muslihiddin Mebel{% endblock %}
+{% block description %}Ҳамаи эълонҳои мебели Туркия: анҷомҳои хоб, катҳо, шкафҳо, мизҳои ороишӣ ва комодҳо. Расонидан дар тамоми Тоҷикистон.{% endblock %}
+{% block content %}
+  <div class="shell page-head">
+    <nav class="breadcrumbs" aria-label="Гузариш" data-i18n-aria="breadcrumbs"><a href="/" data-i18n="home">Асосӣ</a><span>›</span><span data-i18n="catalog">Каталог</span></nav>
+    <h1 id="catalog-title" data-i18n="all_ads">Ҳама эълонҳо</h1>
+  </div>
+  <div class="shell catalog-layout">
+    <aside class="filters" aria-label="Филтрҳо" data-i18n-aria="filters">
+      <div class="filter-box">
+        <h3 data-i18n="category">Категория</h3>
+        <div class="filter-list" role="group" aria-label="Категорияҳо" data-i18n-aria="categories">
+          <button class="filter-option category-tab is-active" type="button" data-category="all"><span data-i18n="all_goods">Ҳама молҳо</span> <span data-count="all">—</span></button>
+          <button class="filter-option category-tab" type="button" data-category="bedroom"><span data-i18n="cat_bedroom">Анҷомҳои хоб</span> <span data-count="bedroom">—</span></button>
+          <button class="filter-option category-tab" type="button" data-category="beds"><span data-i18n="cat_beds">Катҳо</span> <span data-count="beds">—</span></button>
+          <button class="filter-option category-tab" type="button" data-category="wardrobes"><span data-i18n="cat_wardrobes">Ҷевонҳо</span> <span data-count="wardrobes">—</span></button>
+          <button class="filter-option category-tab" type="button" data-category="dressers"><span data-i18n="cat_dressers">Мизҳои ороишӣ</span> <span data-count="dressers">—</span></button>
+          <button class="filter-option category-tab" type="button" data-category="details"><span data-i18n="cat_details">Ҷевончаҳо, мизчаҳо, оинаҳо</span> <span data-count="details">—</span></button>
+          <button class="filter-option category-tab" type="button" data-category="favorites"><span>♡ <span data-i18n="favorites">Интихобшуда</span></span> <span data-count="favorites">0</span></button>
+        </div>
+      </div>
+      <div class="filter-box">
+        <h3 data-i18n="price_som">Нарх, сомонӣ</h3>
+        <div class="price-range">
+          <input type="number" id="price-min" min="0" inputmode="numeric" placeholder="аз" data-i18n-placeholder="from" aria-label="Нарх аз" data-i18n-aria="price_from" />
+          <input type="number" id="price-max" min="0" inputmode="numeric" placeholder="то" data-i18n-placeholder="to" aria-label="Нарх то" data-i18n-aria="price_to" />
+        </div>
+        <p class="filter-hint" data-i18n="price_hint">Молҳо бо нархи мувофиқашаванда ҳамеша нишон дода мешаванд.</p>
+      </div>
+      <div class="filter-help">
+        <b data-i18n="help_title">Чизи лозимиро наёфтед?</b>
+        <p data-i18n="help_text">Ба фурӯшанда нависед — мебелро мувофиқи хонаи шумо интихоб мекунем.</p>
+        <a class="btn btn-whatsapp btn-block" href="https://wa.me/{{ shop.whatsapp }}" target="_blank" rel="noreferrer"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg><span data-i18n="write_whatsapp">Дар WhatsApp навиштан</span></a>
+      </div>
+    </aside>
+    <section class="catalog-results">
+      <div class="results-bar">
+        <span id="results-count" data-i18n="loading">Бор мешавад…</span>
+        <label class="sort-select"><span data-i18n="sort">Тартиб</span>
+          <select id="sort-select">
+            <option value="default" data-i18n="sort_default">Тартиби мағоза</option>
+            <option value="new" data-i18n="sort_new">Аввал навҳо</option>
+            <option value="cheap" data-i18n="sort_cheap">Аввал арзонҳо</option>
+            <option value="expensive" data-i18n="sort_expensive">Аввал гаронҳо</option>
+            <option value="name" data-i18n="sort_name">Аз рӯи ном</option>
+          </select>
+        </label>
+      </div>
+      <div class="listing-grid listing-grid-3" id="product-grid" data-catalog="true" aria-live="polite"><p class="loading-state" data-i18n="loading_ads">Эълонҳо бор мешаванд…</p></div>
+    </section>
+  </div>
+{% endblock %}

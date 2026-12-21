@@ -1,0 +1,21 @@
+{% extends "storefront/base.html" %}
+{% block title_key %}title_product{% endblock %}
+{% block title_attr %}{% if not product.name %} data-i18n="title_product"{% endif %}{% endblock %}
+{% block title %}{% if product.name %}{{ product.name }} — Muslihiddin Mebel{% else %}Мебел — Muslihiddin Mebel{% endif %}{% endblock %}
+{% block description %}{% if product.description %}{{ product.description|truncatechars:160 }}{% else %}Эълони Muslihiddin Mebel. Дар WhatsApp нависед, то мавҷудият, нарх ва расониданро аниқ кунед.{% endif %}{% endblock %}
+{% block og_type %}product{% endblock %}
+{% block og_title %}{% if product.name %}{{ product.name }}{% if product.price %} — {{ product.price }} сомонӣ{% endif %}{% else %}Muslihiddin Mebel{% endif %}{% endblock %}
+{% block og_description %}{% if product.description %}{{ product.description|truncatechars:160 }}{% else %}Мебели Туркия. Расонидан дар тамоми Тоҷикистон.{% endif %}{% endblock %}
+{% block og_image %}{% if product_image %}{{ product_image }}{% else %}{{ site_origin }}/brand-hero-1200.jpg{% endif %}{% endblock %}
+{% block content %}
+  <div class="shell page-head">
+    <nav class="breadcrumbs" aria-label="Гузариш" data-i18n-aria="breadcrumbs"><a href="/" data-i18n="home">Асосӣ</a><span>›</span><a href="/catalog" data-i18n="catalog">Каталог</a><span>›</span><span data-detail-breadcrumb data-i18n="product">Мол</span></nav>
+  </div>
+  <section class="shell product-detail" id="product-detail" data-product-id="{{ product_id }}">
+    <p class="loading-state" data-i18n="loading_ad">Эълон бор мешавад…</p>
+  </section>
+  <section class="shell block">
+    <div class="block-head"><h2 data-i18n="similar">Эълонҳои монанд</h2><a class="link" href="/catalog" data-i18n="whole_catalog">Тамоми каталог →</a></div>
+    <div class="listing-grid" id="product-grid" data-exclude-product="{{ product_id }}" data-limit="4" aria-live="polite"><p class="loading-state" data-i18n="loading_ads">Эълонҳо бор мешаванд…</p></div>
+  </section>
+{% endblock %}

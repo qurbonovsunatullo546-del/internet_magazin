@@ -1,0 +1,34 @@
+{% extends "storefront/base.html" %}
+{% block title_key %}title_contacts{% endblock %}
+{% block title %}Тамос — Muslihiddin Mebel{% endblock %}
+{% block description %}Бо Muslihiddin Mebel тамос гиред: WhatsApp, Telegram, Instagram ва телефон.{% endblock %}
+{% block content %}
+  <div class="shell page-head">
+    <nav class="breadcrumbs" aria-label="Гузариш" data-i18n-aria="breadcrumbs"><a href="/" data-i18n="home">Асосӣ</a><span>›</span><span data-i18n="contacts">Тамос</span></nav>
+    <h1 data-i18n="contacts_h1">Бо мо тамос гиред</h1>
+  </div>
+  <section class="shell contact-grid">
+    <a class="contact-card contact-card-main" href="https://wa.me/{{ shop.whatsapp }}" target="_blank" rel="noreferrer">
+      <svg aria-hidden="true"><use href="#i-whatsapp"/></svg>
+      <small data-i18n="fastest">Аз ҳама тезтар</small><b>WhatsApp</b>
+      <p data-i18n="wa_card_text">Нависед — фурӯшанда дар бораи мол, нарх ва расонидан зуд ҷавоб медиҳад.</p>
+    </a>
+    <div class="contact-card"><svg aria-hidden="true"><use href="#i-phone"/></svg><small data-i18n="call">Занг задан</small><a class="contact-phone" href="tel:{{ shop_phone_href }}">{{ shop.phone }}</a>{% if shop.phone2 %}<a class="contact-phone" href="tel:{{ shop_phone2_href }}">{{ shop.phone2 }}</a>{% endif %}</div>
+    {% if shop_telegram_url %}<a class="contact-card" href="{{ shop_telegram_url }}" target="_blank" rel="noreferrer"><svg aria-hidden="true"><use href="#i-telegram"/></svg><small data-i18n="write">Навиштан</small><b>Telegram</b></a>{% endif %}
+    {% if shop_instagram_url %}<a class="contact-card" href="{{ shop_instagram_url }}" target="_blank" rel="noreferrer"><svg aria-hidden="true"><use href="#i-instagram"/></svg><small data-i18n="write">Навиштан</small><b>Instagram · @{{ shop.instagram }}</b></a>{% endif %}
+  </section>
+  {% if shop.address or shop.hours %}
+  <section class="shell block">
+    <div class="feature-row">
+      {% if shop.address %}<article class="feature"><svg aria-hidden="true"><use href="#i-pin"/></svg><div><b data-i18n="address">Суроға</b><p>{{ shop.city }}{% if shop.city %}, {% endif %}{{ shop.address }}</p></div></article>{% endif %}
+      {% if shop.hours %}<article class="feature"><svg aria-hidden="true"><use href="#i-truck"/></svg><div><b data-i18n="hours">Соатҳои корӣ</b><p>{{ shop.hours }}</p></div></article>{% endif %}
+    </div>
+  </section>
+  {% endif %}
+  <section class="shell block">
+    <div class="cta-banner">
+      <div><h2 data-i18n="looking">Чизи мушаххасеро меҷӯед?</h2><p data-i18n="looking_text">Ҳама эълонҳоро бинед ва дар он чи писандатон омад, «Дар WhatsApp навиштан»-ро пахш кунед.</p></div>
+      <a class="btn btn-accent btn-lg" href="/catalog" data-i18n="open_catalog">Кушодани каталог</a>
+    </div>
+  </section>
+{% endblock %}

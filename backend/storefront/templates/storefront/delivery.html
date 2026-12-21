@@ -1,0 +1,29 @@
+{% extends "storefront/base.html" %}
+{% block title_key %}title_delivery{% endblock %}
+{% block title %}Расонидан — Muslihiddin Mebel{% endblock %}
+{% block description %}Мебелро ба тамоми Тоҷикистон мерасонем. Масир, мӯҳлат ва арзишро дар WhatsApp бо фурӯшанда аниқ кунед.{% endblock %}
+{% block content %}
+  <div class="shell page-head">
+    <nav class="breadcrumbs" aria-label="Гузариш" data-i18n-aria="breadcrumbs"><a href="/" data-i18n="home">Асосӣ</a><span>›</span><span data-i18n="delivery">Расонидан</span></nav>
+    <h1 data-i18n="delivery_h1">Расонидан дар тамоми Тоҷикистон</h1>
+  </div>
+  <section class="shell block">
+    <div class="how-it-works">
+      <div class="how-head">
+        <h2 data-i18n="delivery_h2">Аз эълон то хонаи шумо</h2>
+        <p class="pre-line">{{ shop.delivery }}</p>
+      </div>
+      <ol class="how-steps">
+        <li><span>1</span><b data-i18n="d1">Интихоб мекунед</b><p data-i18n="d1_text">Молро дар каталог ёбед ва «Дар WhatsApp навиштан»-ро пахш кунед.</p></li>
+        <li><span>2</span><b data-i18n="d2">Муҳокима мекунем</b><p data-i18n="d2_text">Дар WhatsApp мавҷудиятро месанҷем ва шартҳо, мӯҳлат ва арзишро мувофиқа мекунем.</p></li>
+        <li><span>3</span><b data-i18n="d3">Мерасонем</b><p data-i18n="d3_text">Роҳи қулайи расониданро то шаҳри шумо интихоб мекунем.</p></li>
+      </ol>
+    </div>
+  </section>
+  <section class="shell block">
+    <div class="cta-banner">
+      <div><h2 data-i18n="delivery_q">Дар бораи расонидан савол доред?</h2><p data-i18n="delivery_q_text">Ба фурӯшанда нависед — тафсилоти фармоиши шуморо аниқ мекунем.</p></div>
+      <a class="btn btn-whatsapp btn-lg" href="https://wa.me/{{ shop.whatsapp }}" target="_blank" rel="noreferrer"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg><span data-i18n="write_whatsapp">Дар WhatsApp навиштан</span></a>
+    </div>
+  </section>
+{% endblock %}

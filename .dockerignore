@@ -1,0 +1,10 @@
+.git
+.github
+.claude
+data
+**/__pycache__
+**/*.sqlite3*
+backend/staticfiles
+.env
+.env.local
+.env.server

@@ -1,0 +1,12 @@
+{
+  "name": "Muslihiddin Mebel — Админ",
+  "short_name": "MM Админ",
+  "start_url": "/admin",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f2f2f7",
+  "theme_color": "#7a1f2e",
+  "icons": [
+    { "src": "/admin-icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

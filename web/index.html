@@ -1,0 +1,72 @@
+{% extends "storefront/base.html" %}
+{% block content %}
+  <section class="shell hero">
+    <div class="hero-card">
+      <div class="hero-copy">
+        <span class="pill pill-light hero-in" style="--d:0" data-i18n="hero_pill">Muslihiddin Mebel · Сифат · Услуб · Эътимод</span>
+        <h1 class="hero-in" style="--d:1" data-i18n-html="hero_title">Мебеле, ки аз нигоҳи <span>аввал дилро мебарад</span></h1>
+        <p class="hero-in" style="--d:2" data-i18n="hero_text">Анҷомҳои хоб, катҳо, ҷевонҳо ва мизҳои ороишӣ. Моделро интихоб кунед ва ба мо дар WhatsApp, Instagram ё Telegram нависед — фурӯшанда зуд ҷавоб медиҳад.</p>
+        <div class="hero-actions hero-in" style="--d:3">
+          <a class="btn btn-accent btn-lg btn-shine" href="/catalog" data-i18n="view_collection">Дидани коллексия</a>
+        </div>
+        <ul class="hero-social hero-in" style="--d:4">
+          <li><a class="social-link social-whatsapp" href="https://wa.me/{{ shop.whatsapp }}" target="_blank" rel="noreferrer"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg><span><b>WhatsApp</b><small data-i18n="social_write">Навиштан</small></span></a></li>
+          {% if shop_instagram_url %}<li><a class="social-link social-instagram" href="{{ shop_instagram_url }}" target="_blank" rel="noreferrer"><svg aria-hidden="true"><use href="#i-instagram"/></svg><span><b>Instagram</b><small data-i18n="social_write">Навиштан</small></span></a></li>{% endif %}
+          {% if shop_telegram_url %}<li><a class="social-link social-telegram" href="{{ shop_telegram_url }}" target="_blank" rel="noreferrer"><svg aria-hidden="true"><use href="#i-telegram"/></svg><span><b>Telegram</b><small data-i18n="social_write">Навиштан</small></span></a></li>{% endif %}
+        </ul>
+      </div>
+      <div class="hero-logo" id="hero-logo" role="img" aria-label="Логотипи Muslihiddin Mebel" data-i18n-aria="logo_aria">
+        <div class="logo-stage" aria-hidden="true">
+          <img class="logo-photo" src="/brand-hero.jpg" srcset="/brand-hero-1200.jpg 1200w, /brand-hero.jpg 2400w" sizes="100vw" alt="" width="2400" height="1350" fetchpriority="high" />
+        </div>
+        <div class="logo-particles" aria-hidden="true"></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span data-i18n="m_bedrooms">Анҷомҳои хоб</span><i>✦</i><span data-i18n="m_beds">Катҳо бо равшанӣ</span><i>✦</i><span data-i18n="m_wardrobes">Ҷевонҳо бо оина</span><i>✦</i><span data-i18n="m_dressers">Мизҳои ороишӣ</span><i>✦</i><span data-i18n="m_delivery">Расонидан дар тамоми Тоҷикистон</span><i>✦</i><span data-i18n="m_chat">Ҷавоби зуд дар WhatsApp</span><i>✦</i>
+      <span data-i18n="m_bedrooms">Анҷомҳои хоб</span><i>✦</i><span data-i18n="m_beds">Катҳо бо равшанӣ</span><i>✦</i><span data-i18n="m_wardrobes">Ҷевонҳо бо оина</span><i>✦</i><span data-i18n="m_dressers">Мизҳои ороишӣ</span><i>✦</i><span data-i18n="m_delivery">Расонидан дар тамоми Тоҷикистон</span><i>✦</i><span data-i18n="m_chat">Ҷавоби зуд дар WhatsApp</span><i>✦</i>
+    </div>
+  </div>
+
+  <section class="shell block">
+    <div class="block-head reveal"><h2 data-i18n="categories">Категорияҳо</h2><a class="link" href="/catalog" data-i18n="all_ads_arrow">Ҳама эълонҳо →</a></div>
+    <div class="category-tiles">
+      <a class="category-tile reveal" href="/catalog?category=bedroom"><svg aria-hidden="true"><use href="#i-bed"/></svg><b data-i18n="cat_bedroom">Анҷомҳои хоб</b><small data-count="bedroom">—</small></a>
+      <a class="category-tile reveal" href="/catalog?category=beds"><svg aria-hidden="true"><use href="#i-bed2"/></svg><b data-i18n="cat_beds">Катҳо</b><small data-count="beds">—</small></a>
+      <a class="category-tile reveal" href="/catalog?category=wardrobes"><svg aria-hidden="true"><use href="#i-wardrobe"/></svg><b data-i18n="cat_wardrobes">Ҷевонҳо</b><small data-count="wardrobes">—</small></a>
+      <a class="category-tile reveal" href="/catalog?category=dressers"><svg aria-hidden="true"><use href="#i-dresser"/></svg><b data-i18n="cat_dressers">Мизҳои ороишӣ</b><small data-count="dressers">—</small></a>
+      <a class="category-tile reveal" href="/catalog?category=details"><svg aria-hidden="true"><use href="#i-mirror"/></svg><b data-i18n="cat_details">Ҷевончаҳо, мизчаҳо, оинаҳо</b><small data-count="details">—</small></a>
+      <a class="category-tile category-tile-all reveal" href="/catalog"><svg aria-hidden="true"><use href="#i-grid"/></svg><b data-i18n="all_goods">Ҳама молҳо</b><small data-count="all">—</small></a>
+    </div>
+  </section>
+
+  <section class="shell block">
+    <div class="block-head reveal"><h2 data-i18n="our_collection">Коллексияи мо</h2><a class="link" href="/catalog" data-i18n="see_all">Ҳамаро дидан →</a></div>
+    <div class="listing-grid" id="product-grid" aria-live="polite"><p class="loading-state" data-i18n="loading_ads">Эълонҳо бор мешаванд…</p></div>
+  </section>
+
+  <section class="shell block">
+    <div class="how-it-works reveal">
+      <div class="how-head">
+        <h2 data-i18n="how_title">Чӣ тавр дар 3 қадам харидан мумкин</h2>
+        <p data-i18n="how_text">Бе сабад ва формаҳои дароз — ҳама чиз дар WhatsApp бо фурӯшанда ҳал мешавад.</p>
+      </div>
+      <ol class="how-steps">
+        <li><span>1</span><b data-i18n="step1_title">Молро интихоб кунед</b><p data-i18n="step1_text">Мебелро тавассути ҷустуҷӯ ё категорияҳо ёбед.</p></li>
+        <li><span>2</span><b data-i18n="step2_title">Дар WhatsApp нависед</b><p data-i18n="step2_text">Паёми тайёр дар бораи мол кушода мешавад — танҳо онро фиристед.</p></li>
+        <li><span>3</span><b data-i18n="step3_title">Дар бораи расонидан мувофиқа кунед</b><p data-i18n="step3_text">Нарх, мавҷудият ва расониданро дар Тоҷикистон аниқ кунед.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="shell block">
+    <div class="feature-row">
+      <article class="feature reveal"><svg aria-hidden="true"><use href="#i-sofa"/></svg><div><b data-i18n="feat_turkey">Мебел аз Туркия</b><p data-i18n="feat_turkey_text">Коллексияҳое, ки бо диққат ба мавод ва сифат интихоб шудаанд.</p></div></article>
+      <article class="feature reveal"><svg aria-hidden="true"><use href="#i-truck"/></svg><div><b data-i18n="feat_delivery">Расонидан дар тамоми кишвар</b><p data-i18n="feat_delivery_text">Мӯҳлат ва арзиш аз шаҳр вобаста аст — дар WhatsApp аниқ мекунем.</p></div></article>
+      <article class="feature reveal"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg><div><b data-i18n="feat_chat">Ҷавоби зуд</b><p data-i18n="feat_chat_text">Дар WhatsApp, Telegram ё Instagram нависед — фурӯшанда зуд ҷавоб медиҳад.</p></div></article>
+    </div>
+  </section>
+{% endblock %}
